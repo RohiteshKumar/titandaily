@@ -1,0 +1,8 @@
+
+{
+  "name": "Titan Daily Planner",
+  "description": "A high-contrast, structured daily planner for athletes and professionals. Manage your training schedule and daily routines with precision.",
+  "requestFramePermissions": [
+    "vibrate"
+  ]
+}
